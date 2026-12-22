@@ -24,9 +24,7 @@ I read AI papers and the code behind them, then explain them with diagrams you c
 
 - **[Kaël](https://kael.build)**: AI-native project management for construction, built at Inkers
 - **[Hagrid](https://hagrid.satyajit.si)**: a team of AI agents that researches Indian equities
-- **[Quantum Orbital Visualizer](https://atoms.satyajit.si)**: electron orbitals in the browser, computed in Rust and C++
 - **[Vritti UI](https://vritti.satyajit.si)**: React components to copy and paste
-- **[satyajit.fun](https://fun.satyajit.si)**: small, odd browser games
 
 ### Open source
 
