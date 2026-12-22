@@ -1,140 +1,47 @@
-<div align="center">
-    <h1>Hey there 👋, I'm Satyajit</h1>
-    <h2>Your friendly neighbourhood developer 👨‍💻 </h2>
-</div>
+<p align="center"><a href="https://satyajit.si"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+<img width="100%" src="assets/banner-light.svg" alt="Satyajit Ghana. AI agents, reality capture and 3D deep learning. A cat in a green bow tie, drawn as a turning laser scan.">
+</picture></a></p>
+
+I'm Head of Engineering at [Inkers](https://inkers.ai) in Bengaluru. I build AI agents for construction, and the capture side of it too: a 360° walk through a site goes in, and a measured 3D model comes out.
+
+**[Website](https://satyajit.si)** &nbsp;·&nbsp; **[Writing](https://ai.satyajit.si)** &nbsp;·&nbsp; [Resume](https://ai.satyajit.si/resume) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/satyajitghana/) &nbsp;·&nbsp; [X](https://x.com/thesudoer_) &nbsp;·&nbsp; [Scholar](https://scholar.google.com/citations?user=rZCRakQAAAAJ&hl=en)
+
+### Latest writing
+
+I read AI papers and the code behind them, then explain them with diagrams you can play with. [All articles](https://ai.satyajit.si/articles)
 
 <p align="center">
-    <img src="https://github.com/satyajitghana/satyajitghana/raw/master/cat.gif" />
+<!-- writing:start -->
+<a href="https://ai.satyajit.si/articles/geist-mono-highlight"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-1-dark.svg"><img width="49%" src="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-1-light.svg" alt="Geist Mono Highlight: a syntax highlighter that runs inside the font"></picture></a>
+<a href="https://ai.satyajit.si/articles/3dgrut-ray-traced-gaussians"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-2-dark.svg"><img width="49%" src="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-2-light.svg" alt="3DGRUT: what to do when your camera is not a pinhole"></picture></a>
+<a href="https://ai.satyajit.si/articles/open-reality-phone-video-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-3-dark.svg"><img width="49%" src="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-3-light.svg" alt="Open Reality: a phone video an agent can measure, once you give it one real length"></picture></a>
+<a href="https://ai.satyajit.si/articles/map-anything"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-4-dark.svg"><img width="49%" src="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/card-4-light.svg" alt="MapAnything: metric 3D from photos, plus whatever geometry you already have"></picture></a>
+<!-- writing:end -->
 </p>
 
-<p align="center">
-    <img src="https://forthebadge.com/images/badges/contains-cat-gifs.svg">
-    <img src="https://forthebadge.com/images/badges/thats-how-they-get-you.svg">
-    <img src="https://forthebadge.com/images/badges/powered-by-oxygen.svg">
-    <img src="https://forthebadge.com/images/badges/kinda-sfw.svg">
-</p>
+### Things I've built
 
----
+- **[Kaël](https://kael.build)**: AI-native project management for construction, built at Inkers
+- **[Hagrid](https://hagrid.satyajit.si)**: a team of AI agents that researches Indian equities
+- **[Quantum Orbital Visualizer](https://atoms.satyajit.si)**: electron orbitals in the browser, computed in Rust and C++
+- **[Vritti UI](https://vritti.satyajit.si)**: React components to copy and paste
+- **[satyajit.fun](https://fun.satyajit.si)**: small, odd browser games
 
-<font size="+1.5">
-I can work really well when it comes to Computer Vision, Python projects, and anything with C++/C and Linux, from creating custom DNNs and creating a deployment pipeline to creating a high performance gRPC server/client with MongoDB in C++, I am the guy for it.
-</font>
+### Open source
 
----
+- **[torch-point-ops](https://github.com/satyajitghana/torch-point-ops)**: fast 3D point cloud operations for PyTorch
+- **[ige_lio](https://github.com/satyajitghana/ige_lio)**: LiDAR-inertial odometry (IG-LIO) that also uses LiDAR intensity
+- **[sdxl-dreambooth-finetune](https://github.com/satyajitghana/sdxl-dreambooth-finetune)**: fine-tuning SDXL with DreamBooth
+- **[PadhAI-Course](https://github.com/satyajitghana/PadhAI-Course)**: my deep learning course notebooks
 
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=satyajitghana&show_icons=true&title_color=83a598&icon_color=fb4934&text_color=9f9f9f&bg_color=3c383c">
-</p>
-
-<p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=satyajitghana&theme=nord">
-</p>
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/snake-dark.svg">
+<img width="100%" src="https://raw.githubusercontent.com/satyajitghana/satyajitghana/output/snake-light.svg" alt="A snake eating my GitHub contribution graph">
+</picture></p>
 
 <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=nord">
-</p>
-
----
-
-<p align="center">
-    <img src="https://github.com/satyajitghana/satyajitghana/blob/master/dist/github-snake.svg?raw=true">
-</p>
-
----
-
-<p align="center">
-    <img src="https://komarev.com/ghpvc/?username=satyajitghana" alt="satyajitghana" />
-</p>
-
-<h1 align="center">
-    <a href="https://satyajitghana.github.io/" target="_blank" rel="noopener noreferrer">
-    Website: satyajitghana.github.io
-    </a>
-</h1>
-
-<p align="center">
-    <code>PS: click on the badges to view meowre about it</code>
-</p>
-
----
-
-<!-- Resume and University Work -->
-
-<p align="center">
-    <a href="https://github.com/satyajitghana/resume">
-        <img src="https://img.shields.io/static/v1?logo=Adobe%20Illustrator&logoColor=violet&logoWidth=20&label=Resume&labelColor=1d2021&message=Satyajit%20Ghana&color=FC427B&style=for-the-badge">
-    </a>
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/university-work.md">
-        <img src="https://img.shields.io/static/v1?logo=Microsoft%20OneNote&logoColor=violet&logoWidth=20&label=University%20Work&labelColor=1d2021&message=RUAS&color=FFC312&style=for-the-badge">
-    </a>
-
-</p>
-
----
-
-<!-- Core Skills Section -->
-
-<p align="center">
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/cv_deeplearning.md">
-        <img src="https://img.shields.io/static/v1?logo=PyTorch&logoColor=violet&logoWidth=20&label=Core&labelColor=1d2021&message=Computer%20Vision-Deep%20Learning&color=1289A7&style=for-the-badge">
-    </a>
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/competitive_programming.md">
-        <img src="https://img.shields.io/static/v1?logo=CodeChef&logoColor=violet&logoWidth=20&label=Core&labelColor=1d2021&message=Competitive%20Programming&color=05c46b&style=for-the-badge">
-    </a>
-</p>
-
----
-
-<!-- Languages Section -->
-
-<p align="center">
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/c-cpp.md">
-        <img src="https://img.shields.io/static/v1?logo=C%2B%2B&logoColor=violet&logoWidth=20&label=Language&labelColor=1d2021&message=C%20C%2B%2B&color=006266&style=for-the-badge">
-    </a>
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/python.md">
-        <img src="https://img.shields.io/static/v1?logo=Python&logoColor=violet&logoWidth=20&label=Language&labelColor=1d2021&message=Python&color=5f27cd&style=for-the-badge">
-    </a>
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/javascript.md">
-        <img src="https://img.shields.io/static/v1?logo=JavaScript&logoColor=violet&logoWidth=20&label=Language&labelColor=1d2021&message=JavaScript&color=b33939&style=for-the-badge">
-    </a>
-    <a href="https://github.com/satyajitghana/satyajitghana/blob/master/haskell.md">
-        <img src="https://img.shields.io/static/v1?logo=Haskell&logoColor=violet&logoWidth=20&label=Language&labelColor=1d2021&message=Haskell&color=EAB543&style=for-the-badge">
-    </a>
-</p>
-
----
-
-## Packages i've developed / Worked on
-
-- [beamer](https://github.com/satyajitghana/beamer)
-- [tensorrt_demos](https://github.com/satyajitghana/tensorrt_demos)
-- [yoyo_player](https://github.com/satyajitghana/yoyo-player)
-- [flutter_rtmp_publisher](https://github.com/satyajitghana/flutter_rtmp_publisher)
-- [chocolatey-opencv](https://github.com/satyajitghana/chocolatey-opencv)
-
-## NPTEL Courses
-
-- https://github.com/satyajitghana/Medical-Image-Analysis
-- https://github.com/satyajitghana/OpenMP-Programming
-
-## Misc. Stuff
-
-- [Colab KeepAlive Extension](https://github.com/satyajitghana/colab-keepalive)
-- [My Dot Files](https://github.com/satyajitghana/my-dotfiles)
-- [Lambda Calculus](https://github.com/satyajitghana/LambdaCalculus)
-- [Workshops](https://github.com/satyajitghana/Workshops)
-
-
----
-
-Here's a random cat gif
-
-<p align="center">
-    <img src="https://cataas.com/cat/gif">
-</p>
-
----
-
-<p align="center">
-    <img src="https://forthebadge.com/images/badges/made-with-python.svg">
+<img src="https://komarev.com/ghpvc/?username=satyajitghana&label=profile+visits&color=2f9e6e&style=flat-square" alt="Profile visit counter">
+<br>
+<sub>Older things: <a href="cv_deeplearning.md">computer vision</a> · <a href="competitive_programming.md">competitive programming</a> · <a href="c-cpp.md">C and C++</a> · <a href="python.md">Python</a> · <a href="javascript.md">JavaScript</a> · <a href="haskell.md">Haskell</a> · <a href="university-work.md">university</a></sub>
 </p>

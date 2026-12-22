@@ -1,0 +1,45 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [tools/update.py, .github/workflows/update.yml]
+
+permissions:
+  contents: write
+
+concurrency: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Latest writing
+        run: python3 tools/update.py "$RUNNER_TEMP/out"
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: satyajitghana
+          outputs: |
+            dist-tmp/snake-dark.svg?color_snake=#5fe0a0&color_dots=#1b2229,#1d4a37,#2c7a55,#3fa873,#68d79d
+            dist-tmp/snake-light.svg?color_snake=#15201b&color_dots=#edf1ef,#bfe5d1,#7fcba5,#3aa873,#1f7a50
+
+      # Images go to a one-commit branch so daily refreshes never pile up in the history.
+      - name: Publish images and links
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mv dist-tmp/*.svg "$RUNNER_TEMP/out/" && rm -rf dist-tmp
+          if ! git diff --quiet README.md; then
+            git commit -m "Update latest writing" README.md
+            git push
+          fi
+          git checkout --orphan output && git rm -rfq . && cp "$RUNNER_TEMP"/out/*.svg .
+          git add ./*.svg && git commit -qm "Profile images" && git push -f origin output
